@@ -31,7 +31,7 @@ layout: default
         <td class="research-text">
             <a href="{{ '/honeycomb/' | relative_url }}" target="_blank" rel="noopener noreferrer"><span class="papertitle">Honeycomb: Constant-size scene memory representation for video world models</span></a>
             <br>
-            <span class="author"><strong>Jack Wei Lun Shi</strong></span>, <span class="author">Kaichen Zhou</span>, <span class="author">Haoyu Chen</span>, <span class="author">Yufeng Weng</span>, <span class="author">Keane Ong</span>, <span class="author">Ruojin Cai</span>, <span class="author">Hang Hua</span>, <span class="author">Justin K.W. Yeoh</span>, <span class="author">Mengyu Wang</span>
+            <span class="author"><strong>Jack Wei Lun Shi*</strong></span>, <span class="author">Kaichen Zhou*</span>, <span class="author">Haoyu Chen</span>, <span class="author">Yufeng Weng</span>, <span class="author">Keane Ong</span>, <span class="author">Ruojin Cai</span>, <span class="author">Hang Hua</span>, <span class="author">Justin K.W. Yeoh</span>, <span class="author">Mengyu Wang</span>
             <br>
             <em>ICLR</em>, 2027
             <br>
