@@ -33,7 +33,7 @@ layout: default
             <br>
             <span class="author"><strong>Jack Wei Lun Shi</strong></span>, <span class="author">Kaichen Zhou</span>, <span class="author">Haoyu Chen</span>, <span class="author">Yufeng Weng</span>, <span class="author">Keane Ong</span>, <span class="author">Ruojin Cai</span>, <span class="author">Hang Hua</span>, <span class="author">Justin K.W. Yeoh</span>, <span class="author">Mengyu Wang</span>
             <br>
-            <em>arXiv</em>, 2026
+            <em>ICLR</em>, 2027
             <br>
             <a href="{{ '/honeycomb/' | relative_url }}" target="_blank" rel="noopener noreferrer">project page</a> /
             <a href="https://arxiv.org/abs/2609.37690" target="_blank" rel="noopener noreferrer">paper</a> /
@@ -45,13 +45,15 @@ layout: default
     <tr>
         <td class="research-thumb"><img src="/assets/images/thumb_ifccontextnet.png" alt="IFCContextNet target element in context"></td>
         <td class="research-text">
-            <span class="papertitle">Context-aware IFC element classification using geometric, semantic, and spatial graphs</span>
+            <a href="https://bimcompnet-606lab.xaut.edu.cn/" target="_blank" rel="noopener noreferrer"><span class="papertitle">Context-aware IFC element classification using geometric, semantic, and spatial graphs</span></a>
             <br>
             <span class="author">Mingsong Yang</span>, <span class="author">Yuan Cao</span>, <span class="author">Xinhong Hei</span>, <span class="author"><strong>Jack Wei Lun Shi</strong></span>, <span class="author">Haoding Xu</span>, <span class="author">Xiaogang Song</span>, <span class="author">Qin Zhao</span>
             <br>
             <em>Automation in Construction</em>, 2027
             <br>
-            Under review
+            <a href="https://bimcompnet-606lab.xaut.edu.cn/" target="_blank" rel="noopener noreferrer">project page</a> /
+            <a href="https://doi.org/10.1016/j.autcon.2026.107440" target="_blank" rel="noopener noreferrer">paper</a> /
+            <a href="https://github.com/Yang-Mingsong/BIMCompNet" target="_blank" rel="noopener noreferrer">code</a>
             <p>IFCContextNet classifies IFC elements by combining three separately encoded graphs: the element's geometry, its IFC semantic relations, and its surrounding spatial context.</p>
         </td>
     </tr>
